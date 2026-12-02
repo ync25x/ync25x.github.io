@@ -4,7 +4,7 @@
   padding: 0px;
 }
 body {
- background-color: #0C1713; 
+  background-color: #0C1713; 
 
 }
 
@@ -24,13 +24,6 @@ p {
 }
 
 
-/* STYLE IMAGES */
-
-
-
-
-
-
 /* STYLE NAV BAR */
 
 ul {
@@ -39,7 +32,7 @@ ul {
   overflow: hidden;
   padding-top: 0.5em;
   padding-bottom: 0.5em;
-   text-align: center;
+  text-align: center;
 }
 
 li {
